@@ -1,0 +1,39 @@
+# --- interpreter / build artifacts ---
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.o
+*.obj
+*.exe
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- data / results (not tracked) ---
+*.pkl
+*.npz
+*.npy
+*.vtk
+*.vtu
+*.mat
+*.dat
+*.csv
+*.h5
+*.7z
+*.zip
+*.tar*
+
+# --- figures ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
